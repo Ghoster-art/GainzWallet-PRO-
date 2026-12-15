@@ -1,0 +1,6 @@
+{
+  "name": "GainzAlgo V2 Alpha Trading System",
+  "description": "Sistema profesional de trading algorítmico con GainzAlgo V2 Alpha, gráficos interactivos, señales en tiempo real, panel de órdenes y soporte para cuentas Demo y Real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
